@@ -23,7 +23,7 @@
       <thead><tr><th>Project</th><th>What it does</th><th>Stack</th><th>Code</th></tr></thead>
       <tbody>
         {{ range hugo.Data.projects }}
-        <tr><td>{{ .name }}</td><td>{{ .summary }}</td><td>{{ with .stack }}{{ . }}{{ else }}<span class="todo">to fill in</span>{{ end }}</td><td><a href="{{ .link }}">{{ .linklabel }}</a></td></tr>
+        <tr><td>{{ .name }}</td><td>{{ .summary }}</td><td><a href="{{ .link }}">{{ .linklabel }}</a></td></tr>
         {{ end }}
       </tbody>
     </table></div>
