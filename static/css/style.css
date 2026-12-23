@@ -66,9 +66,25 @@ nav a[aria-current]{color:var(--ink);border-bottom:2px solid var(--mark);padding
 .step:not(:last-child)::after{content:"\2192";position:absolute;right:-.7rem;top:50%;transform:translate(50%,-50%);font:500 1.1rem var(--mono);color:var(--muted)}
 .step .num{display:block;font:500 .85rem var(--mono);color:var(--mark);margin-bottom:.5rem}
 .step h3{font-size:1.25rem}
-.step p{color:var(--muted);font-size:.95rem;margin-top:.25rem}
+
+/* tools inside a step (replaces the old ".step p" rule) */
+.step .tool-list{list-style:none;margin:.25rem 0 0;padding:0;color:var(--muted);font-size:.95rem}
+.step .tool-list li{margin:0 0 .3rem;overflow-wrap:anywhere}
+.step .tool-list li:last-child{margin-bottom:0}
+
+/* tool links */
+.tool-link{color:inherit;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.2em;text-decoration-thickness:1px;transition:color .15s,text-decoration-color .15s}
+.tool-link:hover{color:var(--brand);text-decoration-color:currentColor}
+.tool-link:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:.2rem}
+.tool-link[target="_blank"]::after{content:"\2197";display:inline-block;margin-left:.25em;font-size:.8em;text-decoration:none}
+
+/* highlighted step */
 .step.on{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
-.step.on .num,.step.on p{color:inherit;opacity:.85}
+.step.on .num,.step.on .tool-list{color:inherit;opacity:.85}
+.step.on .tool-link{text-decoration-color:currentColor}
+.step.on .tool-link:hover{color:inherit;opacity:1;text-decoration-thickness:2px}
+.step.on .tool-link:focus-visible{outline-color:currentColor}
+
 @media(max-width:900px){.pipe{grid-template-columns:repeat(2,1fr)}.step::after{display:none}}
 @media(max-width:520px){.pipe{grid-template-columns:1fr}}
 

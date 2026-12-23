@@ -1,12 +1,15 @@
 # Steps shown on the home page, in order. Edit titles and details freely.
 # Set highlight: true on at most one step to give it the blue card.
 - title: Validate
-  detail: AmCAT
-  url: https://amcat4.labs.vu.nl/
+  detail1: AmCAT
+  url1: https://amcat4.labs.vu.nl/
+  detail2: AnnoTinder
+  url2: https://annotinder.labs.vu.nl/
 - title: Annotate
   detail: AnnoTinder
   highlight: true
 - title: Analyse
   detail: GPU computing
 - title: Share
-  detail: Open science
+  detail: AmCAT
+  url: https://amcat4.labs.vu.nl/

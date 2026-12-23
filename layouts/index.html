@@ -14,16 +14,35 @@
     <h2 id="pipeline-title" class="sr-only">How our tools fit into the research process</h2>
     <ol class="pipe">
       {{ range $i, $s := hugo.Data.pipeline }}
+
+      {{/* Collect all tools of this step into one list */}}
+      {{ $tools := slice }}
+      {{ with $s.detail }}
+        {{ $tools = $tools | append (dict "name" . "url" $s.url) }}
+      {{ end }}
+      {{ range $n := seq 1 10 }}
+        {{ with index $s (printf "detail%d" $n) }}
+          {{ $tools = $tools | append (dict "name" . "url" (index $s (printf "url%d" $n))) }}
+        {{ end }}
+      {{ end }}
+
       <li class="step{{ if $s.highlight }} on{{ end }}">
         <span class="num">{{ printf "%02d" (add $i 1) }}</span>
         <h3>{{ $s.title }}</h3>
-        <p>
-          {{ with $s.url }}
-            <a class="tool-link" href="{{ if hasPrefix . "http" }}{{ . }}{{ else }}{{ . | relURL }}{{ end }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>{{ $s.detail }}</a>
-          {{ else }}
-            {{ $s.detail }}
+        {{ with $tools }}
+        <ul class="tool-list">
+          {{ range . }}
+          {{ $name := .name }}
+          <li>
+            {{ with .url }}
+              <a class="tool-link" href="{{ if hasPrefix . "http" }}{{ . }}{{ else }}{{ . | relURL }}{{ end }}"{{ if hasPrefix . "http" }} target="_blank" rel="noopener"{{ end }}>{{ $name }}</a>
+            {{ else }}
+              {{ $name }}
+            {{ end }}
+          </li>
           {{ end }}
-        </p>
+        </ul>
+        {{ end }}
       </li>
       {{ end }}
     </ol>
