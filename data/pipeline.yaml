@@ -2,6 +2,7 @@
 # Set highlight: true on at most one step to give it the blue card.
 - title: Validate
   detail: AmCAT
+  url: https://amcat4.labs.vu.nl/
 - title: Annotate
   detail: AnnoTinder
   highlight: true
