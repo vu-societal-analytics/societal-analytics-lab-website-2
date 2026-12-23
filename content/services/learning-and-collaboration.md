@@ -9,7 +9,7 @@ We promote computational knowledge exchange and foster global connections.
 
 The lab connects people with different skills in computational analysis. Our goal is to help social scientists acquire the computing skills they need, without needing a lot of spare time to do it.
 
-![Illustration of a computational methods pipeline](https://societal-analytics.nl/images/illustrations/CompMethPipeline.png)
+<img src="/static/images/services/CompMethPipeline.png" alt="Illustration of a computational methods pipeline" width="50%"/>
 
 ## Three ways to learn
 
