@@ -1,7 +1,10 @@
 {{ $p := . }}
 <header class="top">
   <div class="wrap bar">
-    <a class="logo" href="/"><img src="{{ "images/logo.svg" | relURL }}" alt="Societal Analytics Lab" style="height: 2.5cm;"></a>
+    <a class="logo" href="{{ "/" | relURL }}">
+      <img class="logo-light" src="{{ "images/logo.svg" | relURL }}" alt="Societal Analytics Lab">
+      <img class="logo-dark" src="{{ "images/logo-dark.svg" | relURL }}" alt="" aria-hidden="true">
+    </a>
     <nav aria-label="Main"><ul>
       {{ range .Site.Menus.main }}
       <li><a href="{{ .URL | relURL }}"{{ if eq $p.Section .Identifier }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
