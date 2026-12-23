@@ -1,16 +1,26 @@
 # Add `stack` (languages, frameworks), `license` and `repo` as you fill them in.
+- name: AnnoTinder
+  summary: Fast, focused annotation of text and images, so coding data takes less effort.
+  link: https://annotinder-test.lab.societal-analytics.nl/
+  linklabel: Visit AnnoTinder
+  stack: ""
 - name: AmCAT
   summary: Data validation and text analysis infrastructure for large collections of documents.
   link: https://amcat4.labs.vu.nl/
   linklabel: Visit AmCAT
   stack: ""
-- name: AnnoTinder
-  summary: Fast, focused annotation of text and images, so coding data takes less effort.
-  link: https://annocate.com/
-  linklabel: Visit AnnoTinder
+- name: Nebula
+  summary: VU locally hosted, privacy-preserving access to open-source large language models.
+  link: https://nebula.cs.vu.nl/
+  linklabel: Visit Nebula
   stack: ""
 - name: Scriptorium
   summary: Started as an idea by Rupert Kiddle, and is now part of our projects.
-  link: https://github.com/Rptkiddle/scriptorium
-  linklabel: View on GitHub
+  link: https://scriptorium.lab.societal-analytics.nl/
+  linklabel: Visit Scriptorium
+  stack: ""
+- name: Whisper
+  summary: AI powered tool to transcribe and translated spoken audio.
+  link: https://whisper.lab.societal-analytics.nl/
+  linklabel: Visit Whisper
   stack: ""
