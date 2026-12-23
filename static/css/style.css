@@ -79,11 +79,11 @@ nav a[aria-current]{color:var(--ink);border-bottom:2px solid var(--mark);padding
 .tool-link[target="_blank"]::after{content:"\2197";display:inline-block;margin-left:.25em;font-size:.8em;text-decoration:none}
 
 /* highlighted step */
-.step.on{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
-.step.on .num,.step.on .tool-list{color:inherit;opacity:.85}
-.step.on .tool-link{text-decoration-color:currentColor}
-.step.on .tool-link:hover{color:inherit;opacity:1;text-decoration-thickness:2px}
-.step.on .tool-link:focus-visible{outline-color:currentColor}
+.step.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.step.on .num,.step.on .tool-list{color:#fff;opacity:.85}
+.step.on .tool-link{color:#fff;text-decoration-color:currentColor}
+.step.on .tool-link:hover{color:#fff;opacity:1;text-decoration-thickness:2px}
+.step.on .tool-link:focus-visible{outline-color:#fff}
 
 @media(max-width:900px){.pipe{grid-template-columns:repeat(2,1fr)}.step::after{display:none}}
 @media(max-width:520px){.pipe{grid-template-columns:1fr}}
