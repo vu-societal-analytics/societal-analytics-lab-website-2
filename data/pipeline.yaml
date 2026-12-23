@@ -1,15 +1,19 @@
 # Steps shown on the home page, in order. Edit titles and details freely.
 # Set highlight: true on at most one step to give it the blue card.
 - title: Validate
-  detail1: AmCAT
-  url1: https://amcat4.labs.vu.nl/
-  detail2: AnnoTinder
-  url2: https://annotinder.labs.vu.nl/
+  detail1: Nebula
+  url1: /blogs/20261120_UsingLLMs_safely/
 - title: Annotate
-  detail: AnnoTinder
+  detail1: AnnoTinder
+  url1: https://annotinder-test.lab.societal-analytics.nl/
+  detail2: Whisper
+  url2: https://whisper.lab.societal-analytics.nl/
   highlight: true
 - title: Analyse
-  detail: GPU computing
+  detail1: GPU computing
+  url1: /blogs/20250201_computing-power/
+  detail2: Scriptorium
+  url2: https://scriptorium.lab.societal-analytics.nl/
 - title: Share
   detail: AmCAT
   url: https://amcat4.labs.vu.nl/
