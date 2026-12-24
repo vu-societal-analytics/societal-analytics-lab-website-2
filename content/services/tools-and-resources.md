@@ -27,7 +27,7 @@ You can check more info in the [presentation](/events/LabTool_Online.pdf) we gav
 
 This way, researchers can focus on research rather than acquiring infrastructure:
 
-![Participants at the R workshop](/services/CompMethPipeline_tools.png#w300)
+![Participants at the R workshop](/services/CompMethPipeline_tools.png#fit)
 
 
 
