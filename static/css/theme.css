@@ -19,3 +19,8 @@
 
 /* Dark text on a solid highlight, because light text on yellow is hard to read */
 :root[data-theme="dark"] .hl{background:var(--mark);color:var(--mark-ink)}
+
+/* Lab logo: change the height here */
+.lab-logo{height:2.5rem;width:auto;max-width:100%}
+.lab-logo--dark,:root[data-theme="dark"] .lab-logo--light{display:none}
+:root[data-theme="dark"] .lab-logo--dark{display:block}
