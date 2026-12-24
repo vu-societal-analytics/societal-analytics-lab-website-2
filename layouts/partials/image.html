@@ -1,0 +1,27 @@
+{{- /* Resizes one image. Input: page, src, alt, eager (optional).
+       Looks beside the page first, then in assets/images/.
+       Add #fit to the file name to show the whole image instead of cropping. */ -}}
+{{- $width := 1200 -}}
+{{- $height := 675 -}}
+{{- $u := urls.Parse .src -}}
+{{- $name := strings.TrimPrefix "/" $u.Path -}}
+{{- $img := "" -}}
+{{- if not $u.IsAbs -}}
+  {{- $img = or (.page.Resources.Get $name) (resources.Get (printf "images/%s" $name)) -}}
+{{- end -}}
+{{- if and $img (ne $img.MediaType.SubType "svg") -}}
+  {{- $img = $img.Filter images.AutoOrient -}}
+  {{- $big := "" -}}
+  {{- if eq $u.Fragment "fit" -}}
+    {{- $big = $img.Fit (printf "%dx%d webp q80" $width $height) -}}
+  {{- else -}}
+    {{- $big = $img.Fill (printf "%dx%d Center webp q80" $width $height) -}}
+  {{- end -}}
+  <img class="photo" src="{{ $big.RelPermalink }}" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="{{ .alt }}"{{ if not .eager }} loading="lazy"{{ end }}>
+{{- else if $img -}}
+  <img class="photo" src="{{ $img.RelPermalink }}" alt="{{ .alt }}">
+{{- else if $u.IsAbs -}}
+  <img class="photo" src="{{ .src }}" alt="{{ .alt }}" loading="lazy">
+{{- else -}}
+  {{- errorf "Image %q not found for page %s. Put it in assets/images/." .src .page.Path -}}
+{{- end -}}

@@ -9,6 +9,7 @@
       {{ with .Params.when }}{{ . }}<br>{{ end }}
       {{ with .Params.author }}By {{ . }}.{{ end }}
     </p>
+    {{ with .Params.image }}{{ partial "image.html" (dict "page" $ "src" . "alt" ($.Params.imageAlt | default "") "eager" true) }}{{ end }}
     <div class="body">{{ .Content }}</div>
     <a class="back" href="{{ (site.GetPage (printf "/%s" $s)).RelPermalink }}">Back to {{ (site.GetPage (printf "/%s" $s)).Title }}</a>
   </article>
