@@ -17,4 +17,4 @@ Tired of looking for a way to safely share, search, and analyze research data?
 During the workshop, participants will explore how AmCAT provides as a collaboration environment for discovering, accessing, analyzing, and (re)using 
 textual data. This software is being developed at the Societal Analytics Lab.
 
-We will use these [slides](/blog/amcat_workshop/AmCAT_Workshop_2026.pdf) and will play with this [data](/blog/amcat_workshop/Example_Index_2.csv).
+We will use these [slides](/files/amcat_workshop/AmCAT_Workshop_2026.pdf) and will play with this [data](/files/amcat_workshop/Example_Index_2.csv).
