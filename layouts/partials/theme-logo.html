@@ -1,3 +1,11 @@
-{{- /* Shows logo.svg in light mode and logo-dark.svg in dark mode. */ -}}
+{{- /* Shows logo.svg in light mode and logo-dark.svg in dark mode.
+       The styles are here, and not in a .css file, so that other rules or an old cached file can't undo them. */ -}}
+<style>
+  .lab-logo{height:2.5rem !important;width:auto !important;max-width:100% !important} /* logo size */
+  .lab-logo--light{display:block !important}
+  .lab-logo--dark{display:none !important}
+  :root[data-theme="dark"] .lab-logo--light{display:none !important}
+  :root[data-theme="dark"] .lab-logo--dark{display:block !important}
+</style>
 <img class="lab-logo lab-logo--light" src="{{ "images/logo.svg" | relURL }}" alt="{{ site.Params.shortname }}">
 <img class="lab-logo lab-logo--dark" src="{{ "images/logo-dark.svg" | relURL }}" alt="{{ site.Params.shortname }}">
