@@ -48,7 +48,7 @@ Applications may be rejected if:
 
 # Submission template and other important info
 
-The **submission template can be downloaded [here](/images/blog/CommunalSoftware/Application-form-SoftwareBudget_v1.docx)**, **applicants must submit the word document via (<a href="mailto:analytics-lab.fsw@vu.nl?subject=Software">analytics-lab.fsw</a>) with the subject "Software".**
+The **submission template can be downloaded [here](/blog/CommunalSoftware/Application-form-SoftwareBudget_v1.docx)**, **applicants must submit the word document via (<a href="mailto:analytics-lab.fsw@vu.nl?subject=Software">analytics-lab.fsw</a>) with the subject "Software".**
 
 **The submission must be done by the main applicant**, i.e. the researcher affiliated with the Faculty of Social Sciences at Vrije Universiteit Amsterdam and who is already a member of the Societal Analytics Lab.
 

@@ -7,7 +7,7 @@ author: "Sofia Gil-Clavel"
 
 Written by Sofia Gil-Clavel.
 
-![Struggling Scientist](/images/blog/computing_power/ComputationalNeeds2_DalleImage.svg)
+![Struggling Scientist](/blog/computing_power/ComputationalNeeds2_DalleImage.svg)
 
 Source: This image was created with the assistance of DALL·E 3, in January 22, 2025.
 
@@ -45,23 +45,23 @@ According to IT:
 
 JupyterHub provides users with up to 260 GB of RAM. VU IT provides three possible servers to use (Figure 2).
 
-![Figure 2: JupyterHub servers run by VU IT for Research.](/images/blog/computing_power/Fig2_computing_power.png)
+![Figure 2: JupyterHub servers run by VU IT for Research.](/blog/computing_power/Fig2_computing_power.png)
 
 **Figure 2:** JupyterHub servers run by VU IT for Research. Screenshot from [https://hub.compute.vu.nl/](https://hub.compute.vu.nl/) taken on January 21st, 2025.
 
 In the JupyterHub servers, there are already some popular environments running, such as Python, R/Rstudio, and MATLAB, as well as some environments used by students following a course (Figure 3). So, users just need to open and access one of the three running JupyterHub servers and start using their favorite software.
 
-![Figure 3: Selecting an environment in JupyterHub.](/images/blog/computing_power/Fig3_computing_power.png)
+![Figure 3: Selecting an environment in JupyterHub.](/blog/computing_power/Fig3_computing_power.png)
 
 **Figure 3:** Selecting an environment in JupyterHub.
 
 Once a server and environment are chosen then you can access specific software (Figure 4). Regardless of the environment, you will always have access to the Terminal. The Terminal is under the category “Other” (Figure 4). From the Terminal, it is possible to get more information about the server CPU by tipping the command `lscpu` in the terminal (Figure 5).
 
-![Figure 4: Accessing software based on the environment.](/images/blog/computing_power/Fig4_computing_power.png)
+![Figure 4: Accessing software based on the environment.](/blog/computing_power/Fig4_computing_power.png)
 
 **Figure 4:** Accessing software based on the environment.
 
-![Figure 5: Accessing software based on the environment.](/images/blog/computing_power/Fig5_computing_power.png)
+![Figure 5: Accessing software based on the environment.](/blog/computing_power/Fig5_computing_power.png)
 
 **Figure 5:** Example of the CPU information of the system.
 
@@ -104,7 +104,7 @@ and (b) the High Performance Computer.
 By default, JupyterHub gives users only 3 GB of storage memory, but
 (according to IT) this can be increased (Figure 6).
 
-![Figure 6: Screenshot of how to increase your JupyterHub memory.](/images/blog/computing_power/Fig6_computing_power.png)
+![Figure 6: Screenshot of how to increase your JupyterHub memory.](/blog/computing_power/Fig6_computing_power.png)
 
 **Figure 6:** Screenshot of how to increase your JupyterHub memory. Screenshot taken on Jan. 21st, 2025, from [https://hub.compute.vu.nl/](https://hub.compute.vu.nl/).
 
@@ -120,13 +120,13 @@ to create the directory `/local/data/<VUNetID>`. For this, you need to
 open the Terminal (Figure 4). Once in the Terminal, you need to type the
 command: `mkdir “/local/data/<VUNetID>”`
 
-![Screenshot mkdir.](/images/blog/computing_power/Fig6_1_computing_power.png)
+![Screenshot mkdir.](/blog/computing_power/Fig6_1_computing_power.png)
 
 You can verify that your folder exists by opening your favorite software
 and changing the working directory to the one storing the data. Figure 7
 shows how to do it using Rstudio.
 
-![Figure 7: Checking data folder using Rstudio.](/images/blog/computing_power/Fig7_computing_power.png)
+![Figure 7: Checking data folder using Rstudio.](/blog/computing_power/Fig7_computing_power.png)
 
 **Figure 7:** Checking data folder using Rstudio.
 
@@ -147,7 +147,7 @@ terminal or through a software (more info
 IT for Research provides information on how to transfer the files via
 terminal in the JupyterHub webpage (Figure 8).
 
-![Figure 8: Checking data folder using Rstudio.](/images/blog/computing_power/Fig8_computing_power.png)
+![Figure 8: Checking data folder using Rstudio.](/blog/computing_power/Fig8_computing_power.png)
 
 **Figure 8:** Screenshot of IT for research explanation on how to transfer files using the terminal. Source: [https://hub.compute.vu.nl/](https://hub.compute.vu.nl/), accessed on January 21st, 2025.
 
@@ -165,39 +165,39 @@ can find some other alternatives
 
 Open WinSCP, assuming you already downloaded and installed it.
 
-![Figure a.1](/images/blog/computing_power/Fig8_a1_computing_power.png)
+![Figure a.1](/blog/computing_power/Fig8_a1_computing_power.png)
 
 To establish a connection between your computer and JupyterHub server go to “Tabs/Sites/Site Manager...”.
 
-![Figure a.2](/images/blog/computing_power/Fig8_a2_computing_power.png)
+![Figure a.2](/blog/computing_power/Fig8_a2_computing_power.png)
 
 This will open the “Login” window.
 
-![Figure a.3](/images/blog/computing_power/Fig8_a3_computing_power.png)
+![Figure a.3](/blog/computing_power/Fig8_a3_computing_power.png)
 
 In the “Login” window, press “New Site” and add the information that IT provided. Remember that the number in the “Host name” can be replaced with either 1, 2, or 3, depending on the JupyterHub you are using. Then, press “Save”.
 
-![Figure a.4](/images/blog/computing_power/Fig8_a4_computing_power.png)
+![Figure a.4](/blog/computing_power/Fig8_a4_computing_power.png)
 
 After you pressed “Save”, a new window will pop up. There, you can change the name of the site or leave it as it is. Press “OK” when you are done.
 
-![Figure a.5](/images/blog/computing_power/Fig8_a5_computing_power.png)
+![Figure a.5](/blog/computing_power/Fig8_a5_computing_power.png)
 
 IMPORTANT: If you are working outside VU, then, you need to proxy your connection through the ssh.data.vu.nl stepstone server. For this, in the “Login” window, press the button “Advanced...” and add the information.
 
-![Figure a.6](/images/blog/computing_power/Fig8_a6_computing_power.png)
+![Figure a.6](/blog/computing_power/Fig8_a6_computing_power.png)
 
 Now that the site is saved, you can connect just by clicking on “New Tab”
 
-![Figure a.7](/images/blog/computing_power/Fig8_a7_computing_power.png)
+![Figure a.7](/blog/computing_power/Fig8_a7_computing_power.png)
 
 This will open the “Login” window. There you can choose the site you want to connect to and then “Login”.
 
-![Figure a.8](/images/blog/computing_power/Fig8_a8_computing_power.png)
+![Figure a.8](/blog/computing_power/Fig8_a8_computing_power.png)
 
 After pressing “Login” two new windows will appear sequentially. There you must add your Username and Password.
 
-![Figure a.9](/images/blog/computing_power/Fig8_a9_computing_power.png)
+![Figure a.9](/blog/computing_power/Fig8_a9_computing_power.png)
 
 
 **(ii) Upload the files**
@@ -206,23 +206,23 @@ After pressing “Login” two new windows will appear sequentially. There you m
 
 Once you logged in using your credentials, you will see a window with the files stored in your computer (left) and the server (right).
 
-![Figure b.1](/images/blog/computing_power/Fig8_b1_computing_power.png)
+![Figure b.1](/blog/computing_power/Fig8_b1_computing_power.png)
 
 To change the server directory to the data folder, you need to click on “Open Directory/ Bookmark...”
 
-![Figure b.2](/images/blog/computing_power/Fig8_b2_computing_power.png)
+![Figure b.2](/blog/computing_power/Fig8_b2_computing_power.png)
 
 There, change the directory to /local/data/\<VUNetID\> and press “OK”.
 
-![Figure b.3](/images/blog/computing_power/Fig8_b3_computing_power.png)
+![Figure b.3](/blog/computing_power/Fig8_b3_computing_power.png)
 
 Now, you just need to select the data/files you want to upload and press “Upload”.
 
-![Figure b.4](/images/blog/computing_power/Fig8_b4_computing_power.png)
+![Figure b.4](/blog/computing_power/Fig8_b4_computing_power.png)
 
 The “Upload” window will pup op. There you can confirm the directory where the data/files will be uploaded. Press “OK” if everything is correct.
 
-![Figure b.5](/images/blog/computing_power/Fig8_b5_computing_power.png)
+![Figure b.5](/blog/computing_power/Fig8_b5_computing_power.png)
 
 That is all! Now your data is also in the JupyerHub server!
 
@@ -237,7 +237,7 @@ space is available, then you can judge whether this is more than the
 size of your dataset (Figure 9). Remember that this space is shared with
 others. So, if you are not using the data anymore, then delete it.
 
-![Figure 9: Example of values returned by the command.](/images/blog/computing_power/Fig9_computing_power.png)
+![Figure 9: Example of values returned by the command.](/blog/computing_power/Fig9_computing_power.png)
 
 **Figure 9:** Example of values returned by the command `df -h /local/data`.
 
