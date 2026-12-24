@@ -1,5 +1,6 @@
 {{- /* Resizes one image. Input: page, src, alt, eager (optional).
        Looks beside the page first, then in assets/images/.
+       An image from a web address is downloaded when the site is built.
        Add #fit to the file name to show the whole image instead of cropping.
        Add #w400 (any number) to show the whole image 400 pixels wide. */ -}}
 {{- $width := 1200 -}}
@@ -7,7 +8,20 @@
 {{- $u := urls.Parse .src -}}
 {{- $name := strings.TrimPrefix "/" $u.Path -}}
 {{- $img := "" -}}
-{{- if not $u.IsAbs -}}
+{{- if $u.IsAbs -}}
+  {{- $url := index (split .src "#") 0 -}}
+  {{- with try (resources.GetRemote $url) -}}
+    {{- if .Err -}}
+      {{- warnf "Could not download image %s for page %s, so it is not resized: %s" $url $.page.Path .Err -}}
+    {{- else if not .Value -}}
+      {{- warnf "Image not found at %s for page %s, so it is not resized" $url $.page.Path -}}
+    {{- else if ne .Value.MediaType.MainType "image" -}}
+      {{- warnf "%s on page %s is not a direct link to an image, so it is not resized" $url $.page.Path -}}
+    {{- else -}}
+      {{- $img = .Value -}}
+    {{- end -}}
+  {{- end -}}
+{{- else -}}
   {{- $img = or (.page.Resources.Get $name) (resources.Get (printf "images/%s" $name)) -}}
 {{- end -}}
 {{- if and $img (ne $img.MediaType.SubType "svg") -}}
@@ -35,7 +49,9 @@
 {{- else if $img -}}
   <img class="photo" src="{{ $img.RelPermalink }}" alt="{{ .alt }}">
 {{- else if $u.IsAbs -}}
-  <img class="photo" src="{{ .src }}" alt="{{ .alt }}" loading="lazy">
+  {{- $w := "" -}}
+  {{- if findRE `^w[1-9][0-9]*$` $u.Fragment }}{{ $w = strings.TrimPrefix "w" $u.Fragment }}{{ end -}}
+  <img class="photo" src="{{ .src }}"{{ with $w }} width="{{ . }}"{{ end }} alt="{{ .alt }}" loading="lazy">
 {{- else -}}
   {{- errorf "Image %q not found for page %s. Put it in assets/images/." .src .page.Path -}}
 {{- end -}}
