@@ -9,7 +9,7 @@ We promote computational knowledge exchange and foster global connections.
 
 The lab connects people with different skills in computational analysis. Our goal is to help social scientists acquire the computing skills they need, without needing a lot of spare time to do it.
 
-<img src="/images/services/CompMethPipeline.png" alt="Illustration of a computational methods pipeline" width="200"/>
+![Illustration of a computational methods pipeline](\static\images\services\CompMethPipeline.png)
 
 ## Three ways to learn
 
@@ -44,7 +44,7 @@ We offer R workshops designed for social scientists. They were developed by [Sof
 
 [See the course information](https://github.com/SofiaG1l/R_Course/)
 
-<img src="https://raw.githubusercontent.com/SofiaG1l/R_Course/refs/heads/master/WorkshopBuildUp.png" alt="Diagram showing how the R workshop topics build on each other" width="200"/>
+![Diagram showing how the R workshop topics build on each other](https://raw.githubusercontent.com/SofiaG1l/R_Course/refs/heads/master/WorkshopBuildUp.png)
 
 ## Want to learn or collaborate with us?
 
