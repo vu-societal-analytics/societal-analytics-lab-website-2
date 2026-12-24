@@ -1,6 +1,7 @@
 {{- /* Resizes one image. Input: page, src, alt, eager (optional).
        Looks beside the page first, then in assets/images/.
-       Add #fit to the file name to show the whole image instead of cropping. */ -}}
+       Add #fit to the file name to show the whole image instead of cropping.
+       Add #w400 (any number) to show the whole image 400 pixels wide. */ -}}
 {{- $width := 1200 -}}
 {{- $height := 675 -}}
 {{- $u := urls.Parse .src -}}
@@ -12,12 +13,25 @@
 {{- if and $img (ne $img.MediaType.SubType "svg") -}}
   {{- $img = $img.Filter images.AutoOrient -}}
   {{- $big := "" -}}
-  {{- if eq $u.Fragment "fit" -}}
+  {{- $showW := 0 -}}
+  {{- $showH := 0 -}}
+  {{- $custom := findRE `^w[1-9][0-9]*$` $u.Fragment -}}
+  {{- if $custom -}}
+    {{- /* The file is saved at up to double width, so it stays sharp on high-resolution screens. */ -}}
+    {{- $w := math.Min (int (strings.TrimPrefix "w" $u.Fragment)) $img.Width | int -}}
+    {{- $big = $img.Resize (printf "%dx webp q80" (int (math.Min (mul $w 2) $img.Width))) -}}
+    {{- $showW = $w -}}
+    {{- $showH = int (math.Round (div (mul (float $w) $big.Height) $big.Width)) -}}
+  {{- else if eq $u.Fragment "fit" -}}
     {{- $big = $img.Fit (printf "%dx%d webp q80" $width $height) -}}
   {{- else -}}
     {{- $big = $img.Fill (printf "%dx%d Center webp q80" $width $height) -}}
   {{- end -}}
-  <img class="photo" src="{{ $big.RelPermalink }}" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="{{ .alt }}"{{ if not .eager }} loading="lazy"{{ end }}>
+  {{- if not $custom -}}
+    {{- $showW = $big.Width -}}
+    {{- $showH = $big.Height -}}
+  {{- end -}}
+  <img class="photo" src="{{ $big.RelPermalink }}" width="{{ $showW }}" height="{{ $showH }}" alt="{{ .alt }}"{{ if not .eager }} loading="lazy"{{ end }}>
 {{- else if $img -}}
   <img class="photo" src="{{ $img.RelPermalink }}" alt="{{ .alt }}">
 {{- else if $u.IsAbs -}}
