@@ -1,7 +1,7 @@
 ---
 title: "Mahdi Rahimi"
 start_date: 2026-11-01
-image: "images/team/Mahdi.JPG"
+image: "/team/Mahdi.JPG"
 role: "Lab Research Engineer"
 linkedinurl: "https://www.linkedin.com/in/mahdirahimi/"
 promoted: true

@@ -1,7 +1,7 @@
 ---
 name: "Gabriella Bollici"
 start_date: 2025-04-01
-image: "images/team/Gabriella.jpg"
+image: "/team/Gabriella.jpg"
 role: "Lab Event Co-Organizer"
 linkedinurl: "https://nl.linkedin.com/in/gabriella-bollici-bab32123b"
 promoted: true

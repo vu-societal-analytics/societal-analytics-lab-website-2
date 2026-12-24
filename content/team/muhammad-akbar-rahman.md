@@ -1,7 +1,7 @@
 ---
 name: "Muhammad Akbar Rahman"
 start_date: 2026-10-01
-image: "images/team/2026_muhammad_akbar_rahman.jpg"
+image: "/team/2026_muhammad_akbar_rahman.jpg"
 role: "Research Intern"
 linkedinurl: "https://www.linkedin.com/in/muhammad-akbar-rahman-8951a9127/"
 weight: 1

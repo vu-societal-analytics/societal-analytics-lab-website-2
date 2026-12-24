@@ -1,7 +1,8 @@
 ---
 name: "Saori Maeda"
 start_date: 2026-09-01
-image: "images/team/2026_saori_maeda.jpg"
+end_date: 2026-12-31
+image: "/team/2026_saori_maeda.jpg"
 role: "Research Intern"
 linkedinurl: "https://www.linkedin.com/in/saori-maeda-80b426131/?locale=ja"
 weight: 1
