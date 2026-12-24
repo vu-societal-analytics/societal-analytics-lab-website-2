@@ -1,0 +1,21 @@
+/* Light and dark mode chosen with the button in the header.
+   The colours are the same as in style.css: change them in both files. */
+:root[data-theme="light"]{
+  --bg:#f5f7fa;--surface:#fff;--ink:#12213b;--muted:#4d5b73;--line:#d8dee8;
+  --brand:#005f99;--brand-ink:#fff;--teal:#0f8b7d;color-scheme:light}
+:root[data-theme="dark"]{
+  --bg:#0e1626;--surface:#16213a;--ink:#eef2f8;--muted:#a6b3c8;--line:#27344f;
+  --brand:#5ab4ec;--brand-ink:#0e1626;--teal:#4fd1c0;color-scheme:dark}
+:root[data-theme="light"] :is(.contact,.next){background:var(--ink);color:var(--bg)}
+:root[data-theme="dark"] :is(.contact,.next){background:var(--surface);color:var(--ink)}
+
+.theme-toggle{display:grid;place-items:center;flex:none;width:2.75rem;height:2.75rem;padding:0;border:1.5px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);cursor:pointer}
+.theme-toggle:hover{background:var(--surface)}
+.theme-toggle svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .sun,:root[data-theme="dark"] .theme-toggle .moon{display:none}
+:root[data-theme="dark"] .theme-toggle .sun{display:block}
+.bar .theme-toggle{margin-left:auto}
+@media(min-width:901px){.bar .theme-toggle{margin-left:0}}
+
+/* Dark text on a solid highlight, because light text on yellow is hard to read */
+:root[data-theme="dark"] .hl{background:var(--mark);color:var(--mark-ink)}
