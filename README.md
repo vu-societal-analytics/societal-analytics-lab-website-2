@@ -16,6 +16,8 @@ flowchart LR
     Q --> D["Team member"]
     Q --> E["Project or tool"]
     Q --> F["Text on a main page"]
+    Q --> I["Image"]
+    Q --> J["PDF, slides, data<br/>or other file"]
     Q --> G["Menu, email or social links"]
     Q --> H["Colours or fonts"]
 
@@ -25,11 +27,11 @@ flowchart LR
     D --> D1["data/team.yaml<br/>See section 4"]
     E --> E1["data/projects.yaml<br/>See section 5"]
     F --> F1["layouts/<br/>See section 6"]
+    I --> I1["assets/images/<br/>See section 8"]
+    J --> J1["static/files/<br/>See section 9"]
     G --> G1["hugo.toml<br/>See section 7"]
     H --> H1["static/css/style.css<br/>See section 7"]
 ```
-
-To add pictures to an event, blog post or service, see [section 8](#8-images).
 
 ## How to make a change
 
@@ -206,7 +208,7 @@ Some text is stored elsewhere:
 | Menu items and their order | `[[menus.main]]` blocks in `hugo.toml` |
 | Email address, member form, social links | `[params]` in `hugo.toml` |
 | Footer | `layouts/partials/footer.html` |
-| Colours, fonts and spacing | `static/css/style.css` |
+| Colours, fonts and spacing | `static/css/style.css` (change colours in `static/css/theme.css` too, if that file exists) |
 
 These changes affect every page, so check the whole site afterwards.
 
@@ -239,6 +241,25 @@ The words between the square brackets describe the image for people who can't se
 
 File names must match exactly, including capital letters. Avoid spaces in file names.
 
+## 9. PDFs, slides, data and other files
+
+Upload files that are not images to `static/files/`. Don't put them in `assets/`, because links to them there give a 404 error.
+
+Then link to the file from the page. Leave out the word `static` and start with `/`:
+
+```markdown
+[Download the slides](/files/slides.pdf)
+```
+
+| Where the file is | What you write |
+|---|---|
+| `static/files/slides.pdf` | `/files/slides.pdf` |
+| `static/files/blogs/data.csv` | `/files/blogs/data.csv` |
+
+- File names must match exactly, including capital letters. Avoid spaces in file names.
+- GitHub accepts files up to 25 MB in the browser. For larger files, link to a service such as Zenodo or OSF.
+- Everything in `static/` is public, even if no page links to it.
+
 ## Preview on your own computer (optional)
 
 1. [Install Hugo](https://gohugo.io/installation/).
@@ -254,6 +275,7 @@ The preview updates each time you save a file.
 | The change isn't online | Is there a green check in the **Actions** tab? If so, wait a few minutes and reload the page. |
 | A new event or post is missing | Is its `date` in the future? |
 | "Image not found" error | Does the file name match exactly, and is the file in `assets/images/`? |
+| A link to a file gives a 404 error | Is the file in `static/files/`, and does the link start with `/files/`? |
 | "Raw HTML omitted" warning | Replace the HTML tags in that file with Markdown. |
 | An error in a `.yaml` file | Check the spaces at the start of the lines, and add quotation marks around text with a colon. |
 | You want to undo a change | Open the file, click **History**, and copy back the earlier text. |
