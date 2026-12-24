@@ -44,7 +44,7 @@ We offer R workshops designed for social scientists. They were developed by [Sof
 
 [See the course information](https://github.com/SofiaG1l/R_Course/)
 
-![Diagram showing how the R workshop topics build on each other](https://raw.githubusercontent.com/SofiaG1l/R_Course/refs/heads/master/WorkshopBuildUp.png#w100)
+![Diagram showing how the R workshop topics build on each other](https://raw.githubusercontent.com/SofiaG1l/R_Course/refs/heads/master/WorkshopBuildUp.png#wfit)
 
 ## Want to learn or collaborate with us?
 
