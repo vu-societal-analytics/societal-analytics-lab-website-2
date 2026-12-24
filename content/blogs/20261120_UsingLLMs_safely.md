@@ -121,7 +121,7 @@ R tutorials to interact with Ollama using:
 
 * [tidyllm](https://edubruell.github.io/tidyllm/articles/tidyllm_local_models.html)
 
-* Here is our minimal example [LLMs_Ollama_locally.R](https://github.com/vu-societal-analytics/societal-analytics-lab-website/blob/master/_blogs/R_scripts/LLMs_Ollama_locally.R)
+* Here is our minimal example [LLMs_Ollama_locally.R](/files/20261120_UsingLLMs_safely/R_scripts/LLMs_Ollama_locally.R)
 
 * Here is an extended example that covers more concepts, such as classification 
 and models' validation: [Zero-shot Classification with LLMs](https://r4css.vanatteveldt.com/chapters/11-llms.html).
@@ -165,7 +165,7 @@ already has all the packages needed to run Ollama in JupyterHub.
 
 R tutorials to interact with Ollama using:
 
-* Here is our minimal example [LLMs_VU_JupyterHub.R](https://github.com/vu-societal-analytics/societal-analytics-lab-website/blob/master/_blogs/R_scripts/LLMs_VU_JupyterHub.R)
+* Here is our minimal example [LLMs_VU_JupyterHub.R](/files/20261120_UsingLLMs_safely/R_scripts/LLMs_VU_JupyterHub.R)
 
 * Here is an extended example that covers more concepts, such as structured output: [Running generative models remotely on (paid) APIs](https://github.com/ccs-amsterdam/r-course-material/blob/master/tutorials/LLMs_3_APIs.md).
 
@@ -192,7 +192,7 @@ the models run faster).
 
 R tutorials to interact with Ollama using:
 
-* Here is our minimal example, in it we use ellmer instead of tidyllm, [LLMs_VU_Nebula.R](https://github.com/vu-societal-analytics/societal-analytics-lab-website/blob/master/_blogs/R_scripts/LLMs_VU_Nebula.R)
+* Here is our minimal example, in it we use ellmer instead of tidyllm, [LLMs_VU_Nebula.R](/files/20261120_UsingLLMs_safely/R_scripts/LLMs_VU_Nebula.R)
 
 > **Hint:** In Nebula, you can also run coding agents. Check this tutorial
 to learn more about it:

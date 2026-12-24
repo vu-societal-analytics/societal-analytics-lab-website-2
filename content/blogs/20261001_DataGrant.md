@@ -76,7 +76,7 @@ The report should be published before December 31st, 2027. The report should als
 
 # Submission template and other important info
 
-The **submission template can be downloaded [here](/blog/DataGrant_2025/ApplicationFromDataLabelGrant_SAL_2026.docx)**, 
+The **submission template can be downloaded [here](/files/DataGrant/ApplicationFromDataLabelGrant_SAL_2026.docx)**, 
 **applicants must submit the pdf via this link: [https://forms.office.com/e/TU4CnGjEUg](https://forms.office.com/e/TU4CnGjEUg).**
 
 **The submission must be done by the main applicant**, i.e. the researcher 

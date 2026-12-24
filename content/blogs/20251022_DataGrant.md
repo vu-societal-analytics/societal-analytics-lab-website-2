@@ -56,7 +56,7 @@ At the end of the project, applicants need to submit a final report on how the g
 
 # Submission template and other important info
 
-The **submission template can be downloaded [here](/blog/DataGrant_2025/ApplicationFromDataLabelGrant_SAL_2025.docx)**, **applicants must applicants must submit the pdf via this link: [https://vuamsterdam.eu.qualtrics.com/jfe/form/SV_a9qAaogdeFiLg3k](https://vuamsterdam.eu.qualtrics.com/jfe/form/SV_a9qAaogdeFiLg3k).**
+The **submission template can be downloaded [here](/files/DataGrant/ApplicationFromDataLabelGrant_SAL_2025.docx)**, **applicants must applicants must submit the pdf via this link: [https://vuamsterdam.eu.qualtrics.com/jfe/form/SV_a9qAaogdeFiLg3k](https://vuamsterdam.eu.qualtrics.com/jfe/form/SV_a9qAaogdeFiLg3k).**
 
 **The submission must be done by the main applicant**, i.e. the researcher affiliated with the Faculty of Social Sciences at Vrije Universiteit Amsterdam and who is already a member of the Societal Analytics Lab. **The submission should not contain any information that may disclose the id of the applicants.**
 
