@@ -31,5 +31,4 @@ The documentary Coded Bias explores how artificial intelligence can inherit and 
   
 </div>
 
-<img src="https://m.media-amazon.com/images/M/MV5BYzY4NTdkYTQtMjU3ZS00MTZjLWJlM2UtMDkwNDU5ZDVhZTE2XkEyXkFqcGc@._V1_.jpg"/>
-
+![](https://m.media-amazon.com/images/M/MV5BYzY4NTdkYTQtMjU3ZS00MTZjLWJlM2UtMDkwNDU5ZDVhZTE2XkEyXkFqcGc@._V1_.jpg#fit)
