@@ -9,9 +9,7 @@ The Societal Analytics Lab offers a range of services for VU FSW researchers, an
 
 Our main goal is to facilitate the use of big multimodal data and computational methods:   
 
-<p align="center">
-  <img src="/services/CompMethPipeline.png" />
-</p>
+![The computational pipeline](/services/CompMethPipeline.png#fit)
 
 
 For this, we have acquired our computing server, in which we have safely stored popular tools: 
@@ -24,20 +22,12 @@ For this, we have acquired our computing server, in which we have safely stored 
 
 You can check more info in the [presentation](/events/LabTool_Online.pdf) we gave during the Lab tools introduction [event](https://societal-analytics.nl/events/20250519_talk/).
 
-<p align="center">
-  <img src="/services/OurOwn_seso.png" />
-</p>  
+![Our own servers](/services/OurOwn_seso.png#fit)
+
 
 This way, researchers can focus on research rather than acquiring infrastructure:
 
-![Participants at the R workshop](/services/CompMethPipeline_tools.png#fit)
-
-![Participants at the R workshop](/services/CompMethPipeline_tools.png)
-
-<p align="center">
-  <img src="/services/CompMethPipeline_tools.png" />
-</p>
-
+![Participants at the R workshop](/services/CompMethPipeline_tools.png#w300)
 
 
 
