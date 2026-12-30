@@ -1,7 +1,7 @@
 ---
 name: "Sofia Gil-Clavel"
 start_date: 2024-11-01
-image: "/team/SofiaAlone2.png"
+image: "https://github.com/SofiaG1l/sofiag1l.github.io/blob/master/assets/images/GilClavel_2026.jpg"
 role: "Lab Manager/Researcher"
 linkedinurl: "https://sofiag1l.github.io/"
 promoted: true
